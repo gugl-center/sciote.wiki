@@ -1,10 +1,12 @@
 1. **Install Python, pip and virtualenv**  
+
    Install Python from the [official website](https://www.python.org/) and run
    the following command in the command line:
 
    ```bat
    pip3 install -U pip virtualenv
    ```
+
 2. **Clone this repository**  
 
    ```bat
@@ -24,8 +26,8 @@
    .\venv\Scripts\activate
    ```
 
-   You will see the `(venv)` tag prefixing your cmd prompt. To later
-   deactivate the virtualenv, run
+   You will see the `(venv)` tag prefixing your cmd prompt. To later deactivate
+   the virtualenv, run
 
    ```bat
    deactivate

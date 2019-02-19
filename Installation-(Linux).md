@@ -34,8 +34,8 @@ _This guide is made for Debian- and Ubuntu-based Linux distributions._
    source ./venv/bin/activate
    ```
 
-   You will see the `(venv)` tag prefixing your cmd prompt. To later
-   deactivate the virtualenv, run
+   You will see the `(venv)` tag prefixing your cmd prompt. To later deactivate
+   the virtualenv, run
 
    ```sh
    deactivate
