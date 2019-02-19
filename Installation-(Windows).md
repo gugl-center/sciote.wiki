@@ -15,7 +15,7 @@
 
    ```bat
    cd sciote
-   virtualenv --system-site-packages -p python3 ./venv
+   virtualenv -p python3 ./venv
    ```
 
 4. **Activate the virtualenv**
