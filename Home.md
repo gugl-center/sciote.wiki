@@ -1,1 +1,8 @@
-Welcome to the sciote wiki!
+# Sciote - Wiki
+
+## Table of Contents
+
+- Installation
+  - Windows
+  - macOS
+  - Linux
